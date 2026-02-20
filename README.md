@@ -72,7 +72,7 @@ email_research_assistant/
 
 1. **Clone the repository**
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/AmnaBibi-25/email-research-assistant.git
 cd email_research_assistant
 ```
 
